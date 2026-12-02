@@ -59,7 +59,7 @@ NOT_MEASURED; matched cohorts versus current lead choice, valid completions, del
 ## 8. Decision / handoff
 **Proposal-stage decision:** GO
 **Research disposition:** NEEDS_EVIDENCE
-**Decision reason / next permitted step:** source-native hypothetical closure; initial PAUSE/DORMANT, RESUME and history reconciliation before outreach.
+**Decision reason / next permitted step:** source-native hypothetical closure; owner RESUME recorded, ACTIVE/ALLOW; reuse #257 after exact persisted-case recheck and owner approval; no POST.
 **Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md)
 **Rights and publication:** MIT checked; #257 owner ruling binding; draft only.
 **AI disclosure:** AI-generated research, no independent review or runtime test.

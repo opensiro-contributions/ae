@@ -16,7 +16,7 @@
 **Closest existing solution:** [advice](https://github.com/clemens33/ae/blob/94eb58497d463fbd404cbea5ad639e536119047e/src/l3_services/advice.rs) read-only no consumer; [history](https://github.com/clemens33/ae/blob/94eb58497d463fbd404cbea5ad639e536119047e/docs/quota-history.md) PACE but checkpoint/advice current facts; [reseat](https://github.com/clemens33/ae/blob/94eb58497d463fbd404cbea5ad639e536119047e/src/l4_orchestration/autoreseat.rs) present recovery; #257 future S8.
 **Relevant original Issues/PRs:** [#257](https://github.com/clemens33/ae/issues/257) OPEN, four comments; #119 usage-aware lead, #287 descriptive stats, #140 parked, #299/#305/#309/#318 recovery/effort. No open PR returned.
 **On-top distinctness:** future-cohort horizon and durable strategy/outcome feedback, not generic router.
-**Source ambiguity / rights blockers:** future S8 contract not fixed; records/owner decision prerequisite; initial PAUSE/DORMANT; history unresolved.
+**Source ambiguity / rights blockers:** future S8 contract not fixed; records/owner decision prerequisite; ACTIVE/ALLOW following owner RESUME; bounded comment-channel history limitation retained, target-specific review recorded in roadmap.md.
 
 ## 3. Minimal complete S4 first-party C construction
 **Required property:** Opt-in developer-composed future-cohort strategy actor chooses among approved profiles using future quota windows; later native spawn consumes its authorized choice and returns correlated outcomes to the next strategy.
@@ -50,7 +50,7 @@
 **Validation state:** NOT_RUN
 **Ownership of truth:** native owner decides product; Index historical grade authoritative; future runtime evidence needed.
 **Cost status:** NOT_MEASURED
-**Next permitted action:** RESUME, history reconciliation, exact approval before publication.
+**Next permitted action:** Exact persisted-case recheck and owner approval before publication; no POST.
 **Human backlink:** [issue.md](issue.md)
 **case receipt:** [roadmap.md](roadmap.md)
 **AI disclosure:** AI-generated plan, no independent review or execution.

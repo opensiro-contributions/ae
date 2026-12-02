@@ -19,10 +19,10 @@
 - Methodology: accepted Profile 0.2.4 / Skills 0.3.8; current releases 0.2.4 / 0.3.9. No regrade.
 
 ## Rights and authority
-MIT checked; no separate CLA/DCO/AI restriction found in inspected root/.github paths. Fork parent and push verified. Initial PAUSE/DORMANT; no attributable ALLOW. Owner ruling in #257 on 2026-11-08: automatic choice only after month of task records and subsequent decision.
+MIT checked; no separate CLA/DCO/AI restriction found in inspected root/.github paths. Fork parent and push verified. Initial PAUSE/DORMANT superseded by explicit owner RESUME on 2026-12-02; ACTIVE/ALLOW recorded at 60546853018398b0226cd576b4a884b78d41dfd5. Owner ruling in #257 on 2026-11-08: automatic choice only after month of task records and subsequent decision.
 
 ## Existing work / overlap
-[#257](https://github.com/clemens33/ae/issues/257) OPEN, four comments read; S8 auto:<role> already planned. #119 usage-aware lead, #287 descriptive stats not routing, #140 closed parked router, #299/#305/#309/#318 closed recovery/effort, #303 owner vision not schedule. No open original PR returned. History discovery: bounded archive 5e641ec9401b40800080791b2e490491522b1734, no candidate records, native search no errors; #257 and unrelated #59. HISTORY_UNVERIFIED due to initial missing metadata/case; no digest reconciled. Existing issue comment only, never duplicate issue.
+[#257](https://github.com/clemens33/ae/issues/257) OPEN, four comments read; S8 auto:<role> already planned. #119 usage-aware lead, #287 descriptive stats not routing, #140 closed parked router, #299/#305/#309/#318 closed recovery/effort, #303 owner vision not schedule. No open original PR returned. History discovery: bounded archive 5e641ec9401b40800080791b2e490491522b1734, no candidate records, native search no errors; #257 and unrelated #59. Initial missing-meta blocker resolved. Live bounded history scan complete for the selected fork and named archive; classifier HISTORY_UNVERIFIED remains for non-new-Issue channels. Exact #257 thread read in full (four comments, all clemens33, latest 6720071245); open/unlocked, no prior OpenSiro comment in thread. Native author:xLagerFeuer and commenter:xLagerFeuer searches both returned zero, incomplete_results=false. Discussions disabled. #59 is unrelated identity issue. No exhaustive historical novelty claim. Existing issue comment only, never duplicate issue.
 
 ## Function ownership
 - S1 disposition: A; scoped worker work and reply; preserve.
@@ -63,4 +63,12 @@ Matched cohorts versus lead choice: valid completions, latency, retries/reseats,
 ## Delivery and publication
 - Result: PLAN_ONLY
 - External issue: DRAFT — NOT PUBLISHED
-[issue.md](issue.md), [maintainer-comment-draft.md](maintainer-comment-draft.md). Destination https://github.com/clemens33/ae/issues/257; PAUSE/DORMANT, history unresolved; no approval request or external action.
+[issue.md](issue.md), [maintainer-comment-draft.md](maintainer-comment-draft.md). Destination https://github.com/clemens33/ae/issues/257; ACTIVE/ALLOW; exact comment draft, REUSE_EXISTING channel review recorded below. Pending mechanical recheck and explicit exact owner approval; no external action.
+
+- Publication review source HEAD: 94eb58497d463fbd404cbea5ad639e536119047e
+- Publication review action: original_issue_comment
+- Publication review destination: https://github.com/clemens33/ae/issues/257
+- Publication review title SHA256: be2cc5e3da1a5a9859a6ea1d09467d0f8b245ad8529bc43876f94271f0ae649d
+- Publication review history SHA256: 645637f99a4ec8db466b4c7812c6d18bbb672456e19f942207f09f997f0b3990
+- Publication review resolution: REUSE_EXISTING
+- Publication review rationale: Reuse native [#257](https://github.com/clemens33/ae/issues/257): existing S8 proposes opt-in automatic choice, not a separate feature request. [Owner ruling](https://github.com/clemens33/ae/issues/257#issuecomment-6720071245) reserves automatic choice until one month of task records. The additive acceptance question is future-cohort horizon and scoped expiring strategy receipt with later native admission and correlated forecast/outcome feedback, not current routing, discovery or reseat. Full target thread has four maintainer comments and no OpenSiro comment; bounded publisher searches empty. Withdraw if native S8 already intends this closure. HISTORY_UNVERIFIED for comment channel is retained, no global novelty asserted; exact target-specific review supports a separately approved comment only.
