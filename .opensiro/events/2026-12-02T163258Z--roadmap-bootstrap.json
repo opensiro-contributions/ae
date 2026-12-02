@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-02T163258Z--roadmap-bootstrap",
+  "recorded_at": "2026-12-02T16:32:58Z",
+  "actor": "chatgpt-roadmap-agent",
+  "kind": "DECISION",
+  "case_id": "future-profile-adaptation-20261202",
+  "decision": "GO",
+  "evidence_urls": [
+    "https://github.com/clemens33/ae/issues/257",
+    "https://github.com/clemens33/ae/commit/94eb58497d463fbd404cbea5ad639e536119047e",
+    "https://github.com/opensiro/vsm-harness-index/blob/790a0237f4e95e700654a6dd122ea00b7879a599/assessments/ae/ae.md"
+  ],
+  "next_action": "Initial restrictive bootstrap PAUSE/DORMANT; owner RESUME required before history reconciliation write or outreach. GO is research decision only."
+}
