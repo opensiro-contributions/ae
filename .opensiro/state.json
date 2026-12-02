@@ -2,8 +2,8 @@
   "schema_version": 1,
   "original_repository": "clemens33/ae",
   "working_fork": "opensiro-contributions/ae",
-  "attention": "DORMANT",
-  "owner_control": "PAUSE",
-  "last_event_id": "2026-12-02T163258Z--roadmap-bootstrap",
-  "updated_at": "2026-12-02T16:32:58Z"
+  "attention": "ACTIVE",
+  "owner_control": "ALLOW",
+  "last_event_id": "2026-12-02T164306Z--owner-resume",
+  "updated_at": "2026-12-02T16:43:06Z"
 }

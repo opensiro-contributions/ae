@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-02T164306Z--owner-resume",
+  "recorded_at": "2026-12-02T16:43:06Z",
+  "actor": "xLagerFeuer",
+  "kind": "DECISION",
+  "decision": "RESUME",
+  "case_id": "future-profile-adaptation-20261202",
+  "evidence_urls": [
+    "https://github.com/opensiro-contributions/ae/commit/203c393486297d95910e408d67fcf9ffbfbbaf5d"
+  ],
+  "owner_instruction": "RESUME clemens33/ae. Set ACTIVE/ALLOW and complete Roadmap to approval of full comment in #257 via Siro VM.",
+  "next_action": "Reconcile publication evidence; no POST without exact approval."
+}
