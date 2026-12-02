@@ -18,6 +18,8 @@
 **On-top distinctness:** future-cohort horizon and durable strategy/outcome feedback, not generic router.
 **Source ambiguity / rights blockers:** future S8 contract not fixed; records/owner decision prerequisite; ACTIVE/ALLOW following owner RESUME; bounded comment-channel history limitation retained, target-specific review recorded in roadmap.md.
 
+**Existing-composition check — Upstream [#124](https://github.com/opensiro/upstream/pull/124), 1a90346e75d121960a5a1201a84c08b2f4caa2ca:** S4 baseline is —, not ?. Accepted Index blob remains current. A no-source-change candidate uses developer-authored [prompt/spawn_instructions](https://github.com/clemens33/ae/blob/94eb58497d463fbd404cbea5ad639e536119047e/docs/getting-started/config.md#text-only-a-seat-that-may-spawn-needs) for an authorized lead/colead, quota/PACE, advice, explicit spawn --using, [memo/ask/review](https://github.com/clemens33/ae/blob/94eb58497d463fbd404cbea5ad639e536119047e/docs/reference/helpers.md), worker outcomes and peer review to carry a future-cohort decision to the next batch. This could close a prompt-level prospective loop; NOT_TESTED. The [delegation contract](https://github.com/clemens33/ae/blob/94eb58497d463fbd404cbea5ad639e536119047e/docs/reference/delegation.md) grants routine profile choice, not arbitrary policy changes; the [orchestrator charter](https://github.com/clemens33/ae/blob/94eb58497d463fbd404cbea5ad639e536119047e/contrib/aeorchestrator/CHARTER.md) prohibits spawn from that seat. No plugin/SDK path ([VISION](https://github.com/clemens33/ae/blob/94eb58497d463fbd404cbea5ad639e536119047e/VISION.md)). Advice is read-only, history is not read by advice, and spawn records birth/brief but no typed future-strategy receipt or consumption contract. Existing generic prompt/memo and profile selection do not establish an equivalent function-specific prospective decision/feedback constructor under Methodology 0.3.9; neither do they prove it impossible. No source changes are necessary to trial the prompt-level alternative. Only if it fails to establish equivalent decision ownership and closure, propose the smallest #257 integration: a bounded prospective decision receipt, opt-in consumption with fresh policy/authority checks and correlated forecast/outcome return. Hard receipt enforcement is not C itself. If equivalent native composition is established, withdraw the feature proposal and route to Index re-review; no regrade here.
+
 ## 3. Minimal complete S4 first-party C construction
 **Required property:** Opt-in developer-composed future-cohort strategy actor chooses among approved profiles using future quota windows; later native spawn consumes its authorized choice and returns correlated outcomes to the next strategy.
 | Element | Source anchor | Proposed contract |
@@ -33,7 +35,7 @@
 ## 4. Priorities, optional alternative and stopping rules
 **P0 and P1:** future strategy closure; records, ruling, grant, evidence, admission, feedback.
 **P2:** NONE
-**Alternative path:** native lead selection; no separate feature if S8 covers closure.
+**Alternative path:** no-source-change lead composition above; no separate feature if equivalent closure is established.
 **Stop:** Withdraw if S8 already provides this future decision, later authorized effect and feedback, or native admission cannot preserve policy.
 
 ## 5. Future source-native acceptance — derive tests, do not copy a matrix

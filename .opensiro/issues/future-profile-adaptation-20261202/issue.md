@@ -27,7 +27,7 @@ These are ownership categories, not quality ranks.
 **Target transition:** S4=— -> S4=C
 **Function-specific disturbance:** future quota resets and provider availability across planned cohorts.
 **Proposed C capability (P0):** Opt-in developer-composed future-cohort strategy actor chooses among approved profiles using future quota windows; later native spawn consumes its authorized choice and returns correlated outcomes to the next strategy.
-**Best native operator alternative:** lead uses ae quota / ae profiles --for and explicit --using.
+**Best native operator alternative:** configure lead/colead spawn_instructions for prospective quota-driven cohort decisions, explicit --using, memo and reviewed outcome return. Plausible no-source-change loop, not tested; equivalent function-specific closure not established. See AI/receipt existing-composition check. Only propose the missing S8 path if this alternative is insufficient.
 **Expected user benefit:** hypothesized fewer avoidable allocation failures, not demonstrated.
 **Architectural sufficiency argument:** compose actor with delegated decisive future choice, later native effect and outcome back to next decision; developer composition required.
 
@@ -50,7 +50,7 @@ These are ownership categories, not quality ranks.
 
 ## 6. Independent paths
 **Original-native contribution:** acceptance refinement comment on #257, not duplicate issue.
-**Profile / Skills:** no change or reassessment.
+**Profile / Skills:** no change or regrade; route to Index re-review if equivalent existing native composition is established.
 **Domain fork:** none beyond metadata fork.
 
 ## 7. Cost hypothesis
