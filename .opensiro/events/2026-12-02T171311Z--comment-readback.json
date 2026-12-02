@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-02T171311Z--comment-readback",
+  "recorded_at": "2026-12-02T17:13:11Z",
+  "actor": "opensiro-agent via Siro VM",
+  "kind": "EXTERNAL_COMMENT_READBACK",
+  "decision": "COMMENT_PUBLISHED_VERIFIED",
+  "case_id": "future-profile-adaptation-20261202",
+  "action": "original_issue_comment",
+  "comment_url": "https://github.com/clemens33/ae/issues/257#issuecomment-7353034506",
+  "comment_id": 7353034506,
+  "published_by": "xLagerFeuer",
+  "published_at": "2026-12-02T17:11:45Z",
+  "approved_case_ref": "0b3860c9838f9ac2a49624af08a01e10803a238b",
+  "source_head": "94eb58497d463fbd404cbea5ad639e536119047e",
+  "body_sha256": "cc64e0ae3da47fe4e8a14bacf40cb5a368a6f809ab1f23ed3940b740472acc54",
+  "approval_snapshot": {
+    "original_head": "94eb58497d463fbd404cbea5ad639e536119047e",
+    "title_sha256": "be2cc5e3da1a5a9859a6ea1d09467d0f8b245ad8529bc43876f94271f0ae649d",
+    "body_sha256": "cc64e0ae3da47fe4e8a14bacf40cb5a368a6f809ab1f23ed3940b740472acc54",
+    "evidence_sha256": "7ce01959c9df0f35623205b192035f783bbbc927a33122aa22e845e17f58715b"
+  },
+  "prepost_recheck": "UNCHANGED",
+  "readback": "EXACT_MATCH",
+  "evidence_urls": [
+    "https://github.com/clemens33/ae/issues/257#issuecomment-7353034506",
+    "https://github.com/opensiro-contributions/ae/commit/0b3860c9838f9ac2a49624af08a01e10803a238b"
+  ],
+  "next_action": "Observe native maintainer feedback; no further outreach or implementation without authority."
+}
